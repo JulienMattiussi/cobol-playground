@@ -1,6 +1,14 @@
 # 🖥️ COBOL Playground
 
 An online IDE for writing and executing COBOL code in your browser.
+For fun or study only
+
+DO NOT DEPLOY IN PRODUCTION
+Risks are : 
+- Kill your server
+- Loose all your files
+- Leak all your life
+- Basically, every risk your can imagine if someone random has a backdoor access to your own server
 
 ## Features
 
