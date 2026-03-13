@@ -18,6 +18,9 @@ Risks are :
 - 🎨 Modern, responsive UI
 - 🔒 Safe sandboxed execution
 
+<img width="1878" height="907" alt="image" src="https://github.com/user-attachments/assets/6c5ddc4f-9b23-49e3-a95a-84e5c2decb16" />
+
+
 ## Tech Stack
 
 **Backend:**
